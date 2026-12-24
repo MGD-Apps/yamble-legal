@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yamble — Confidentialité</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formel et clair, un document qu'on lit pour savoir à quoi s'en tenir
+   IDEA: la page légale d'une petite confiserie, sobre, avec la couleur de la marque en en-tête
+   PICTURE: le bocal de l'icône en petit, dans l'en-tête framboise
+   COLOUR and TYPE: framboise #a3124b en bande d'en-tête, texte sombre sur fond clair ; Fredoka pour les titres, Nunito pour le texte
+   LAYOUT: une colonne de lecture de 680 px, sommaire en tête, sections numérotées par leur titre */
+:root{color-scheme:light dark;--bg:light-dark(#fffafc,#1d0611);--ink:light-dark(#2a0a16,#ffe6ef);--muted:light-dark(#6e3d52,#d9a5b9);--brand:#a3124b;--line:light-dark(#f1d3de,#3a1525);--todo:light-dark(#fff1c2,#4a3a05)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--brand);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.head{max-width:680px;margin:0 auto;display:flex;align-items:center;gap:20px}
+.head svg{width:72px;height:72px;flex:none}
+h1{font:700 clamp(30px,6vw,44px)/1.05 Fredoka,sans-serif;margin:0;text-wrap:balance}
+.head p{margin:6px 0 0;opacity:.9}
+main{max-width:680px;margin:0 auto;padding:32px max(5vw,16px) 64px}
+h2{font:600 24px/1.2 Fredoka,sans-serif;color:var(--brand);margin:36px 0 10px}
+:root[data-theme=dark] h2{color:#ff7fae}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) h2{color:#ff7fae}}
+.lead{font-size:19px}
+nav{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:20px 0}
+nav ol{margin:0;padding-left:20px;columns:2;column-gap:28px}
+@media(max-width:560px){nav ol{columns:1}}
+nav a{color:inherit}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--muted)}
+.todo{background:var(--todo);padding:1px 6px;border-radius:5px;font-weight:700}
+a{color:var(--brand)}
+.foot{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--muted)}}
+</style>
+</head>
+<body>
+<header><div class="head">
+  <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect x="372" y="250" width="280" height="590" rx="110" fill="#fff" opacity=".18"/><circle cx="512" cy="735" r="92" fill="#e63946"/><circle cx="512" cy="545" r="92" fill="#ffd23f"/><circle cx="512" cy="355" r="92" fill="#22c3c9"/><path d="M372 250V770a110 110 0 0 0 110 70h60a110 110 0 0 0 110-70V250" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round"/><rect x="340" y="186" width="344" height="74" rx="26" fill="#ffc93c"/></svg>
+  <div><h1>Politique de confidentialité</h1><p>Jeu Yamble, iOS et Android · Mise à jour le 19 novembre 2026</p></div>
+</div></header>
+<main>
+  <p class="lead">Yamble ne vous demande aucune information personnelle : pas de compte, pas d'adresse e-mail, pas de nom. Certaines données techniques sont toutefois traitées par les services intégrés au jeu (publicité, achats, compte de jeu, statistiques). Cette page explique lesquelles, pourquoi, et comment exercer vos droits.</p>
+  <nav aria-label="Sommaire"><ol>
+    <li><a href="#editeur">Qui édite le jeu</a></li><li><a href="#jeu">Ce que le jeu enregistre</a></li>
+    <li><a href="#partenaires">Services partenaires</a></li><li><a href="#bases">Finalités et bases légales</a></li>
+    <li><a href="#pubs">Votre choix sur les pubs</a></li><li><a href="#duree">Durée de conservation</a></li>
+    <li><a href="#droits">Vos droits</a></li><li><a href="#enfants">Enfants</a></li>
+  </ol></nav>
+
+  <h2 id="editeur">Qui édite le jeu</h2>
+  <p>Yamble est édité par Ghegad, responsable du traitement au sens du Règlement général sur la protection des données (RGPD). Contact : <a href="mailto:contact@mgd-apps.com">contact@mgd-apps.com</a>.</p>
+
+  <h2 id="jeu">Ce que le jeu enregistre</h2>
+  <p>Votre progression (niveau atteint, pièces, étoiles, décorations, réglages) est enregistrée sur votre téléphone. Si vous êtes connecté à Game Center (iPhone) ou à Google Play Jeux (Android), une copie de cette progression est sauvegardée dans votre compte de jeu, pour la retrouver sur un autre appareil. L'éditeur n'a pas de serveur qui stocke vos données.</p>
+
+  <h2 id="partenaires">Services partenaires</h2>
+  <p>Ces services reçoivent des données techniques lorsque vous utilisez le jeu. Chacun les traite selon sa propre politique de confidentialité.</p>
+  <table class="stack">
+    <thead><tr><th>Service</th><th>Rôle</th><th>Données concernées</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Service">Google AdMob</td><td data-l="Rôle">Publicités facultatives et entre les niveaux</td><td data-l="Données">Identifiant publicitaire de l'appareil, adresse IP (position approximative), interactions avec les publicités, données de diagnostic. <a href="https://policies.google.com/privacy">Politique de Google</a></td></tr>
+      <tr><td data-l="Service">RevenueCat</td><td data-l="Rôle">Gestion de l'achat « Pack sans pub »</td><td data-l="Données">Historique d'achat, identifiant anonyme ou identifiant de joueur. <a href="https://www.revenuecat.com/privacy">Politique de RevenueCat</a></td></tr>
+      <tr><td data-l="Service">Apple (App Store, Game Center)</td><td data-l="Rôle">Paiement, succès, classements, sauvegarde</td><td data-l="Données">Identifiant de joueur, scores, sauvegarde de partie. <a href="https://www.apple.com/fr/legal/privacy/">Politique d'Apple</a></td></tr>
+      <tr><td data-l="Service">Google (Play, Play Jeux)</td><td data-l="Rôle">Paiement, succès, classements, sauvegarde</td><td data-l="Données">Identifiant de joueur, scores, sauvegarde de partie. <a href="https://policies.google.com/privacy">Politique de Google</a></td></tr>
+      <tr><td data-l="Service">Google Firebase Analytics, si activé</td><td data-l="Rôle">Statistiques d'utilisation du jeu</td><td data-l="Données">Événements de jeu (niveaux commencés et réussis, usage des aides), identifiant d'installation, modèle d'appareil. <a href="https://policies.google.com/privacy">Politique de Google</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="bases">Finalités et bases légales</h2>
+  <ul>
+    <li><b>Publicités personnalisées</b> : uniquement avec votre consentement, demandé dans le jeu.</li>
+    <li><b>Publicités non personnalisées, lutte contre la fraude, diagnostics</b> : intérêt légitime de l'éditeur à financer un jeu gratuit et à le faire fonctionner correctement.</li>
+    <li><b>Achats et restauration des achats</b> : exécution du contrat de vente.</li>
+    <li><b>Sauvegarde, succès et classements</b> : fourniture du service que vous activez en vous connectant à votre compte de jeu.</li>
+    <li><b>Statistiques d'utilisation</b> : intérêt légitime à améliorer le jeu (difficulté des niveaux, abandons).</li>
+  </ul>
+
+  <h2 id="pubs">Votre choix sur les pubs</h2>
+  <p>Après le premier niveau, une fenêtre vous demande si vous acceptez les publicités personnalisées. Vous pouvez changer d'avis à tout moment dans <b>Réglages › Publicités › Gérer</b>. Sur iPhone, le jeu vous demande aussi l'autorisation de suivi publicitaire ; vous pouvez la modifier dans les réglages de l'iPhone. Les publicités récompensées sont toujours facultatives, et le Pack sans pub retire celles qui s'affichent entre les niveaux.</p>
+
+  <h2 id="duree">Durée de conservation</h2>
+  <p>Les données du jeu restent sur votre téléphone jusqu'à la désinstallation de l'app, et dans votre compte de jeu tant que vous le gardez. Les données traitées par les services partenaires sont conservées selon leurs propres règles, décrites dans leurs politiques.</p>
+
+  <h2 id="droits">Vos droits</h2>
+  <p>Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, ou vous opposer à leur traitement, en écrivant à <a href="mailto:contact@mgd-apps.com">contact@mgd-apps.com</a>. Comme l'éditeur ne détient pas de données vous concernant, la plupart des demandes se traitent directement auprès des services partenaires ou dans les réglages de votre téléphone. Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la <a href="https://www.cnil.fr">CNIL</a>.</p>
+
+  <h2 id="enfants">Enfants</h2>
+  <p>Yamble ne collecte sciemment aucune donnée personnelle d'enfant. Le jeu s'adresse aux personnes de 13 ans et plus. Si vous pensez qu'un enfant de moins de 13 ans nous a transmis des données, écrivez-nous et nous les supprimerons.</p>
+
+  <p class="foot">Cette politique peut évoluer avec le jeu ; la date de mise à jour figure en haut de la page.</p>
+</main>
+</body>
+</html>
